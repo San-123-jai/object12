@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2>Object Example</h2>
+    <p id="output"></p>
+
+
+    <script>
+        const student = {
+            "name" : "Sanjai",
+            "age" : 21,
+            "course" : "Java",
+            greet: function () {
+                return "Hello"
+            }
+        }
+
+        const name = student.name;
+        const age = student["age"];
+
+        student.age = 22;
+
+
+        document.write("<h3>1. Created Object:</h3>");
+        document.write("<pre>" + JSON.stringify(student,null, 2)+ "</pre>");
+
+
+        document.write("<h3>1. Accessed Properties:</h3>");
+        document.write("<pre>Name:" + name + "\nage: " + age + "</pre>");
+
+
+        document.write("<h3>1. Created Object:</h3>");
+        document.write("<pre>" + JSON.stringify(student.keys)+ "</pre>");
+
+
+        document.write("<h3>1. Created Object:</h3>");
+        document.write("<pre>" + JSON.stringify(student.values)+ "</pre>");
+
+
+        document.write("<h3>1. Created Object:</h3>");
+        document.write("<pre>" + JSON.stringify(student,null, 2)+ "</pre>");
+
+
+            let person = {
+                name:"Sanjai",
+                age:"21",
+
+                sayHello:function(){
+                    return"Hello,my name is" +this.name;
+                }
+            };
+            let nameValue = person.name;
+            let ageValue = person.age;
+
+            person.age = 22;
+            let messaage = person.sayHello();
+            document.getElementById("output").innerHTML =
+            "Name:" + nameValue +"<br>"+
+            "Age:"  +  ageValue +"<br>"+
+            "Updated Age" +person.age +"<br>" +
+            messaage;
+
+
+    </script>
+</body>
+</html>
